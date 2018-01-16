@@ -7,3 +7,6 @@
 ### Payment buttons
 
  * [The Sad State of Payment Buttons](https://uxplanet.org/the-sad-state-of-payment-buttons-4d5cef3b9578)
+
+### Reality checks
+ * [Online shopping in Africa doesn’t work because of this web form](https://hackernoon.com/online-shopping-in-africa-doesnt-work-because-of-this-web-form-e4974a8d165a)
