@@ -1,6 +1,6 @@
 ## Interesting links
 
-## Demos
+### Demos
   * [Stripe Payments Demo](https://github.com/stripe/stripe-payments-demo) - [running demo](https://stripe-payments-demo.appspot.com/).
 
 ### Dev rel articles
