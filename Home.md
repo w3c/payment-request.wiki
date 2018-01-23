@@ -1,5 +1,8 @@
 ## Interesting links
 
+## Demos
+  * [Stripe Payments Demo](https://github.com/stripe/stripe-payments-demo) - [running demo](https://stripe-payments-demo.appspot.com/).
+
 ### Dev rel articles
 
  * [Integrating the Payment Request API with a payment service provider](https://medium.com/dev-channel/integrating-the-payment-request-api-with-a-payment-service-provider-b6a23aa44bd6)
