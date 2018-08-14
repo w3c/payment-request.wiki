@@ -1,4 +1,4 @@
-This page is for observations about how to manage push payments by payment handlers.
+This page is for observations about how to manage push payments by payment handlers. This page was prompted by discussion around [issue 27](https://github.com/w3c/payment-request/issues/27), billing address collection from payment handlers.
 
 # Problem Statement
 
