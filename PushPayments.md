@@ -31,3 +31,11 @@ Example:
  * The merchant responds with a (possibly null) update of the total.
  * The browser gives the (possibly updated) total back to the payment handler.
  * The payment handler displays the total and allows the user to proceed.
+
+## Enable the payment handle to communicate with the merchant (via a merchant server)
+
+* I don't think we've discussed this option but it's conceivable the payment handler could communicate directly with a merchant server.
+
+## Do not initiate push payments in payment handlers
+
+In the scenario described in [issue 759 from AdrianHB](https://github.com/w3c/payment-request/issues/759), payment handlers do not initiate payments. They return information to the merchant either to initiate the payment when satisfied, or request updates from the user (through the payment handler).
