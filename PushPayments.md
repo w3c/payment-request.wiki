@@ -11,7 +11,7 @@ However, if the payment handler initiates payment based on insufficient informat
 
 # Approaches for addressing this issue
 
-WG participants have suggested multiple ways to address this issue.
+WG participants have suggested multiple ways to address this issue. Some of these approaches may not be mutually exclusive.
 
 ## Establish definitive information before launching the payment handler
 
@@ -39,3 +39,5 @@ Example:
 ## Do not initiate push payments in payment handlers
 
 In the scenario described in [issue 759 from AdrianHB](https://github.com/w3c/payment-request/issues/759), payment handlers do not initiate payments. They return information to the merchant either to initiate the payment when satisfied, or request updates from the user (through the payment handler).
+
+This is a more general approach, adding a step to push payments to enable the merchant control before payment initiates.
