@@ -13,6 +13,8 @@ However, if the payment handler initiates payment based on insufficient informat
 
 WG participants have suggested multiple ways to address this issue. Some of these approaches may not be mutually exclusive.
 
+<!-- toc -->
+
 ## Establish definitive information before launching the payment handler
 
 For example, prompt the user to enter a definitive billing address before being allowed to select a third party payment handler. 
