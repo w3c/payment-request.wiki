@@ -36,8 +36,13 @@ Example:
 
 * I don't think we've discussed this option but it's conceivable the payment handler could communicate directly with a merchant server.
 
-## Do not initiate push payments in payment handlers
+## Merchant initiates payment on the backend given data from payment handler
 
-In the scenario described in [issue 759 from AdrianHB](https://github.com/w3c/payment-request/issues/759), payment handlers do not initiate payments. They return information to the merchant either to initiate the payment when satisfied, or request updates from the user (through the payment handler).
+In this approach, a step is added between the merchant pushing "Ok" in the payment handler and initiation of the payment: the merchant receives data, analyzes it, and, if satisfied, forwards it to a service (e.g., identified by a URL) where payment initiation happens. If the merchant is not satisfied, they can use the retry() method.
 
-This is a more general approach, adding a step to push payments to enable the merchant control before payment initiates.
+Adrian Hope-Bailie describes this scenario in [issue 759 from AdrianHB](https://github.com/w3c/payment-request/issues/759).
+
+## Payment handler initiates payment after confirmation by merchant
+
+In this approach, a step is added between the merchant pushing "Ok" in the payment handler and initiation of the payment: the merchant receives data, analyzes it, and, if satisfied, returns a confirmation to the payment handler, which then proceeds with the payment. If the merchant is not satisfied, they can request to abort() the payment handler and then retry().
+
