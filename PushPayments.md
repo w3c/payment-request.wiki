@@ -21,7 +21,7 @@ For example, prompt the user to enter a definitive billing address before being 
 
 In this flow, the payment handler can request updated information when necessary, and only initiate payment once satisfied with the information.
 
-Example:
+Example flow:
 
  * The user has not yet selected a billing address.
  * The user selects a payment handler.
