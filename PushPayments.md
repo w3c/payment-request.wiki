@@ -4,7 +4,7 @@ This page is for observations about how to manage push payments by payment handl
 
 Once a user selects a payment handler and the browser launches it, there is no further communication (or at least not in general) from the merchant or browser to the payment handler. When the user completes interaction with the payment handler, the payment handler returns data to the browser. For some payment methods (e.g., credit cards) where the payment handler does not initiate payment, this is not a problem. The merchant can receive data in the payment response and request corrections of the user through <code>retry()</code>.
 
-However, if the payment handler initiates payment based on insufficient information exchange with the merchant, this can create problems. Scenarios include:
+However, if the payment handler initiates payment based on insufficient information exchange with the merchant, this can create problems. Here are scenarios that illustrate potential problems:
 
 * The payment handler is the authoritative source of billing address. The <code>total</code> from the merchant depends on billing address (e.g., VAT) and thus the <code>total</code> received by the payment handler is wrong. Payment occurs before it can be corrected by the merchant.
 * The user engages in some other activity in the payment handler (e.g., reaching agreement on the terms of a real-time loan) based on information from the merchant, but that information needs to be changed based on the user's interaction with the payment handler (e.g., the billing address affects the total, and the loan depends on the total.)
