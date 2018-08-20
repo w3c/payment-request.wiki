@@ -11,7 +11,7 @@ However, if the payment handler initiates payment based on insufficient informat
 
 # Approaches for addressing this issue
 
-WG participants have suggested multiple ways to address this issue. Some of these approaches may not be mutually exclusive.
+WG participants have suggested multiple ways to address this issue. Some of these approaches may not be mutually exclusive. This document is only meant to summarize ideas, not analyze or endorse them.
 
 ## Establish definitive information before launching the payment handler
 
