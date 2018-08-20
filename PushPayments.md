@@ -17,7 +17,7 @@ WG participants have suggested multiple ways to address this issue. Some of thes
 
 For example, prompt the user to enter a definitive billing address before being allowed to select a third party payment handler. 
 
-## Enable the payment handle to communicate with the merchant (via the browser)
+## Enable the payment handler to communicate with the merchant (via the browser)
 
 In this flow, the payment handler can request updated information when necessary, and only initiate payment once satisfied with the information.
 
