@@ -7,7 +7,7 @@
 
     b. Additional features not currently supported (e.g., vouchers)
 
-    c. Unavailable payment methods (either because no payment handler is available, or because the browser does not support payment handlers).
+    c. Preferred payment methods that are not available through Payment Request (either because the user does not have a payment handler, or because the browser does not support payment handlers).
 
 Even Shopify, who have experimented the most, have not found a solution to dealing with 2c above, they restricted their pilot to only merchants who used cards.
 
