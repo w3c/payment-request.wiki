@@ -1,3 +1,5 @@
+Status: Notes by Matt Saxon.
+
 ## Problems:
 
 1.	Recent A/B testing from Shopify has shown significant cart abandonment, specifically, on first use.
