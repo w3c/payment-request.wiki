@@ -9,7 +9,8 @@ Problems:
 
     c. Additional payment methods; not supported by PaymentHandler or browsers which don’t support PaymentHandler spec.
 
-Even Shopify, who have experimented the most, have not found a solution to dealing with 2c above, they restricted their pilot to only merchants who used cards
+Even Shopify, who have experimented the most, have not found a solution to dealing with 2c above, they restricted their pilot to only merchants who used cards.
+
 Furthermore, their solution to 2b was not entirely satisfactory IMO.
 
 Hypothesis:
