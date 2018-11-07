@@ -1,11 +1,11 @@
 ## Problems:
 
 1.	Recent A/B testing from Shopify has shown significant cart abandonment, specifically, on first use.
-2.	Merchants also need a way to allow legacy payment page access for;
+2.	Merchants also need a way to allow legacy payment page access for:
      
     a. Abandonment due to ‘new experience’
 
-    b. Additional features not currently supported (e.g. vouchers)
+    b. Additional features not currently supported (e.g., vouchers)
 
     c. Additional payment methods; not supported by PaymentHandler or browsers which don’t support PaymentHandler spec.
 
