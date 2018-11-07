@@ -4,7 +4,9 @@ Problems:
 2.	Merchants also need a way to allow legacy payment page access for;
      
     a. Abandonment due to ‘new experience’
+
     b. Additional features not currently supported (e.g. vouchers)
+
     c. Additional payment methods; not supported by PaymentHandler or browsers which don’t support PaymentHandler spec.
 
 Even Shopify, who have experimented the most, have not found a solution to dealing with 2c above, they restricted their pilot to only merchants who used cards
