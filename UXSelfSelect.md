@@ -1,5 +1,10 @@
 Status: Notes by Matt Saxon.
 
+## Quick summary:
+
+1.       Remove the modal dialogue that is brought up on .Show()
+2.       Instead have a browser chrome or operating systems gesture that bring up the PaymentSheet when .Show() is in effect 
+
 ## Problems:
 
 1.	Recent A/B testing from Shopify has shown significant cart abandonment, specifically, on first use.
