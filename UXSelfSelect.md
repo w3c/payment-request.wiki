@@ -2,8 +2,8 @@ Status: Notes by Matt Saxon.
 
 ## Quick summary:
 
-1. Remove the modal dialogue that is brought up on .Show()
-2. Instead have a browser chrome or operating systems gesture that bring up the PaymentSheet when .Show() is in effect 
+1. Delay the appearance of the modal dialogue that is currently brought up on .Show()
+2. Instead have the browser native chrome or an operating systems gesture that bring up the PaymentSheet. This gesture is available when .Show() is in effect.
 
 ## Problems:
 
