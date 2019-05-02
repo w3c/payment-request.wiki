@@ -1,4 +1,4 @@
-Status: The Web Payments Working Group plans to revisit use cases supported by Payment Request API version 1, and nearby use cases that might be achievable with some modest changes or additions. This is a document in development and does not reflect any consensus. 
+Status May 2019: The [Web Payments Working Group](https://www.w3.org/Payments/WG/) plans to revisit use cases supported by Payment Request API version 1, and nearby use cases that might be achievable with some modest changes or additions. This is a document in development and does not reflect any consensus. 
 
 # Introduction
 # Flows
