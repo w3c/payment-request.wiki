@@ -14,4 +14,5 @@ Others interested in this work: Puneet Shah.
 * [Introductions / Demos](https://github.com/w3c/payment-request-info/wiki/Introductions)
 * [FAQ](https://github.com/w3c/payment-request-info/wiki/FAQ)
 * [Developer guides](https://github.com/w3c/payment-request-info/wiki/DeveloperGuides)
+* [Previous Use Cases documentation of Web Payments IG](https://www.w3.org/TR/2018/NOTE-web-payments-use-cases-20180719/)
 * [More resources](https://github.com/w3c/payment-request-info/wiki/)
