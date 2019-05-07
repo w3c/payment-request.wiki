@@ -26,7 +26,7 @@ The WPWG uses several terms in specific ways:
 
 Note:
 
-* In many cases, the entity that owns a proprietary payment method may be the only entity that distributes a payment handler for that payment method. The payment method and the payment handler may share the same name.
+* In many cases, the entity that owns a proprietary payment method may be the only entity that distributes a payment handler for that payment method. In that case, the payment method and the payment handler often share the same name.
 
 # Payment Request 1.0 Flow
 
