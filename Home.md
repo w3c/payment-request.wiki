@@ -30,7 +30,7 @@ Note:
 
 # Payment Request 1.0 Flow
 
-The following diagram illustrates the generic Payment Request API flow.
+The following diagram illustrates the generic Payment Request API 1.0 flow.
 
 ![Payment Request 1.0 Flow](https://www.w3.org/2019/05/PaymentRequestFlow.png)
 
