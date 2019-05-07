@@ -18,10 +18,10 @@ To help identify and prioritize enhancements to the next version of the API, the
 
 The WPWG uses several terms in specific ways:
 
-* '''Payment Method'''. An ecosystem for making a payment, such as a credit card payment, credit transfer, direct debit, cryptocurrency, or any of the "*Pay" methods. A payment method is characterized by an identifier (a "payment method identifier") and the request/response data model used by stakeholders in corresponding payment flows. In practice, the payment method identifier is either a URL or a short string (more on this later).
-* '''Payment Instrument'''. Whereas a payment method is a data model (a sort of template), a payment instrument is an instance of that model. Thus, the "basic card" payment method (template) includes "cardholderName" and "cardNumber" and a specific payment instrument might set cardholderName="Jane Smith" and cardNumber="5500 0000 0000 0004."
-* '''Payment Handler'''. A piece of software (Web page, native app, or built into the browser) capable of handling a request for payment on behalf of the user. A payment handler supports one or more payment methods. In the Web payments ecosystem, the user selects a payment instrument managed by a payment handler, and returns that data to the merchant Web site.
-* '''Mediator'''. The mediator manages the communication between the merchant (or whoever is requesting payment) and the payment handlers available to the user. In most cases, the browser fulfills the role of mediator, but other software may also fulfill this role.
+* **Payment Method**. An ecosystem for making a payment, such as a credit card payment, credit transfer, direct debit, cryptocurrency, or any of the "*Pay" methods. A payment method is characterized by an identifier (a "payment method identifier") and the request/response data model used by stakeholders in corresponding payment flows. In practice, the payment method identifier is either a URL or a short string (more on this later).
+* **Payment Instrument**. Whereas a payment method is a data model (a sort of template), a payment instrument is an instance of that model. Thus, the "basic card" payment method (template) includes "cardholderName" and "cardNumber" and a specific payment instrument might set cardholderName="Jane Smith" and cardNumber="5500 0000 0000 0004."
+* **Payment Handler**. A piece of software (Web page, native app, or built into the browser) capable of handling a request for payment on behalf of the user. A payment handler supports one or more payment methods. In the Web payments ecosystem, the user selects a payment instrument managed by a payment handler, and returns that data to the merchant Web site.
+* **Mediator**. The mediator manages the communication between the merchant (or whoever is requesting payment) and the payment handlers available to the user. In most cases, the browser fulfills the role of mediator, but other software may also fulfill this role.
 
 # Flows
 # Use Cases
