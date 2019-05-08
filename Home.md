@@ -90,6 +90,29 @@ The data the flows through the Payment Request and Payment Handler APIs is payme
 * Information storage
 
 # Use Cases
+
+Notes:
+
+* The Web is available on many kinds of devices. These use cases do not call out particular device contexts (e.g., mobile).
+
+## Version 1.0
+
+### Guest Checkout
+
+### Data Capture for User Account
+
+## Enhancements after Version 1.0
+
+### Multi-tender payments
+
+## Web Technologies other than Payment Request API
+
+## Backend Use Cases
+
+### Recurring Payments
+
+
+
 # Implementation status
 * [Payment Request in caniuse](https://caniuse.com/#feat=payment-request)
 # Supporting materials
