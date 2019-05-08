@@ -76,13 +76,18 @@ The data the flows through the Payment Request and Payment Handler APIs is payme
 
 ### Out of Scope
 
+#### Out of Scope because not in WPWG Charter
+
+* Cryptography. But see [Web Crypto API](https://www.w3.org/TR/WebCryptoAPI/) and the [draft work on Encryption for payment methods](https://github.com/w3c/webpayments-crypto/wiki/Encryption)
+* Authentication. But see [Web Authentication API](https://www.w3.org/TR/webauthn/)
+* Network security (e.g., TLS)
+* Hardware protocols (e.g., NFC, Bluetooth). But see [Web NFC](https://www.w3.org/community/web-nfc/) and [Web Bluetooth](https://www.w3.org/community/web-bluetooth/).
+
+#### Out of Scope for other reasons
+
 * User experience of enrollment of instruments
-* Cryptography. But see Web Crypto and the [draft work on Encryption for payment methods](https://github.com/w3c/webpayments-crypto/wiki/Encryption)
-* Authentication. But see Web Authentication.
 * Payment handler communication with servers
 * Information storage
-* Network security (e.g., TLS)
-* Hardware protocols (e.g., NFC, Bluetooth). But see Web NFC and Web Bluetooth.
 
 # Use Cases
 # Implementation status
