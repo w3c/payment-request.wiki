@@ -34,6 +34,10 @@ The following diagram illustrates the generic Payment Request API 1.0 flow.
 
 ![Payment Request 1.0 Flow](https://www.w3.org/2019/05/PaymentRequestFlow.png)
 
+# Payment Request Ecosystem Components
+
+![Payment Request Ecosystem Components](http://www.w3.org/2019/05/prapi-components.png)
+
 # Payment Request 1.0 Ecosystem Scope Notes
 
 ### Payment Request
