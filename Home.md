@@ -36,15 +36,14 @@ The following diagram illustrates the generic Payment Request API 1.0 flow.
 
 # Payment Request 1.0 Ecosystem Scope
 
-## Payment Handlers
+### Out of Scope
 
-@@talk about
-
-* registration
-* native v. Web
-* enrollment
-
-
+* Cryptography. But see Web Crypto.
+* Authentication. But see Web Authentication.
+* Payment handler communication with servers
+* Information storage
+* Network security (e.g., TLS)
+* Hardware protocols (e.g., NFC, Bluetooth). But see Web NFC and Web Bluetooth.
 
 # Use Cases
 # Implementation status
