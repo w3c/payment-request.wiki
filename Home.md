@@ -34,10 +34,17 @@ The following diagram illustrates the generic Payment Request API 1.0 flow.
 
 ![Payment Request 1.0 Flow](https://www.w3.org/2019/05/PaymentRequestFlow.png)
 
-# Payment Request 1.0 Ecosystem Scope
+# Payment Request 1.0 Ecosystem Scope Notes
+
+### Payment Handlers
+
+* Payment Handler API defines the information exchanged at registration, launch, and completion. 
+* Chrome supports a "just-in-time" registration by leveraging payment method owner default preferences in a payment method manifest information, but this is not defined in Payment Handler API.
+* Not yet implemented but under discussion: When there is no payment method owner or no default preference expressed, browsers may also offer default payment handler(s) for a payment method. It is not clear that this requires any changes to any API.
 
 ### Out of Scope
 
+* User experience of enrollment of instruments
 * Cryptography. But see Web Crypto.
 * Authentication. But see Web Authentication.
 * Payment handler communication with servers
