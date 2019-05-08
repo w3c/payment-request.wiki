@@ -77,7 +77,7 @@ The data the flows through the Payment Request and Payment Handler APIs is payme
 ### Out of Scope
 
 * User experience of enrollment of instruments
-* Cryptography. But see Web Crypto.
+* Cryptography. But see Web Crypto and the [draft work on Encryption for payment methods](https://github.com/w3c/webpayments-crypto/wiki/Encryption)
 * Authentication. But see Web Authentication.
 * Payment handler communication with servers
 * Information storage
