@@ -36,6 +36,10 @@ The following diagram illustrates the generic Payment Request API 1.0 flow.
 
 # Payment Request 1.0 Ecosystem Scope Notes
 
+### Payment Request
+
+* Payment request anticipates that the mediator may make available the following information upon request: payerName, payerEmail, payerPhone, shippingAddress, shippingOption.  We are discussing enabling user agents (with payee permission) to forward the request for that data to the payment handler. This may enable more "skip the sheet" user experiences for payment handler-stored data. Note that the choice of which data the mediator can store depends largely on what data is frequently reused.
+
 ### Payment Handlers
 
 * Payment Handler API defines the information exchanged at registration, launch, and completion. 
