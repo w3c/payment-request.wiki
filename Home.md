@@ -34,9 +34,31 @@ The following diagram illustrates the generic Payment Request API 1.0 flow.
 
 ![Payment Request 1.0 Flow](https://www.w3.org/2019/05/PaymentRequestFlow.png)
 
-# Payment Request Ecosystem Components
+## Description of Flow
+
+### Before a Transaction
+
+* For most payment methods, the payer enrolls (sets up an account) with various payment service providers. This includes setting up a card account, online payment service account, bank account, distributed ledger wallet, etc. The payer then provides credentials to payment handlers and registers those handlers with user agent(s) that support the API. 
+* The payee (whether merchant or PSP) builds a checkout experience using the W3C API instead of a Web form. In the description below, we simplify by referring only to the payee. The APIs do not change how merchants and their payment service providers relate.
+
+### During a Transaction
+
+* The payer pushes the "buy" button on the payee Web site.
+* The payee Web site invokes the [Payment Request API](https://w3c.github.io/browser-payment-api/), with information about accepted payment methods (such as the [Basic Card payment method](https://w3c.github.io/payment-method-basic-card/ ) and transaction details (e.g., price, currency, items being purchased). 
+* The mediator computes the intersection of payment methods accepted by the payee and those supported by the payer's payment handlers. The [Payment Method Identifiers](http://w3c.github.io/webpayments-method-identifiers/) specification discusses payment method identifier syntax and matching.
+* The mediator displays to the payer the list of payment handlers that can be used for transaction (because they implement the intersection of payment methods). The [Payment Handler API](https://w3c.github.io/payment-handler/ ) specification defines how Web-based payment handlers participate in this flow.
+* The payer selects a payment handler one to pay.
+* The mediator provides transaction details and payment method-specific data from the payee to the payment handler. The user agent then delegates control to the payment handler.
+* The payer interacts with the payment handler. Payment handlers will vary greatly in the kinds of user interactions they support, for example, whether and how they support authentication, what services they offer in addition to payments, and the user experience optimizations they provide.
+* When payee interaction with the payment handler completes, the payment handler communicates response data back to the user agent, including data specific to the payment method and status information. 
+* The payment handler is closed and returns control to the mediator.
+* The mediator returns the payment handler response to the payee.
+
+# Components and Specifications
 
 ![Payment Request Ecosystem Components](http://www.w3.org/2019/05/prapi-components.png)
+
+The data the flows through the Payment Request and Payment Handler APIs is payment method specific.
 
 # Payment Request 1.0 Ecosystem Scope Notes
 
