@@ -76,6 +76,8 @@ The data the flows through the Payment Request and Payment Handler APIs is payme
 
 ### Out of Scope
 
+The following topics should be considered out of scope for Payment Request API enhancements. Of course, a use case description or flow might refer to "authentication" but that functionality will be addressed through other technology than Payment Request.
+
 #### Out of Scope because not in WPWG Charter
 
 * Cryptography. But see [Web Crypto API](https://www.w3.org/TR/WebCryptoAPI/) and the [draft work on Encryption for payment methods](https://github.com/w3c/webpayments-crypto/wiki/Encryption)
