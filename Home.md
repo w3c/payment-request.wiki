@@ -94,6 +94,7 @@ The data the flows through the Payment Request and Payment Handler APIs is payme
 Notes:
 
 * The Web is available on many kinds of devices. These use cases do not call out particular device contexts (e.g., mobile).
+* In this initial pass, there is no distinction between "use cases" and mere "feature requests." That is because in some cases, the feature definitions are the result of description of use cases in GitHub.
 
 ## Version 1.0
 
