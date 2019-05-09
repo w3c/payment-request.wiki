@@ -113,6 +113,7 @@ We will want to evaluate whether these should be in scope, postponed, or best ad
 * [Help strings for requested fields](https://github.com/w3c/payment-request/issues/864)
 * [New approach for gesture to invoke sheet](https://github.com/w3c/payment-request/issues/834)
 * [New approach to show supported methods before sheet](https://github.com/w3c/payment-request/issues/777)
+* Enable payee to specify additional branding within sheet. (Need specific suggestions here.)
 * Ability to use Payment Request API for information capture within a merchant-owned checkout experience, instead of presenting a checkout box outside the merchant experience (behind the scenes to the guest). 
 
 ### Increased Request Granularity
