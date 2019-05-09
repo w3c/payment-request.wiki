@@ -84,12 +84,14 @@ The following topics should be considered out of scope for Payment Request API e
 * Authentication. But see [Web Authentication API](https://www.w3.org/TR/webauthn/)
 * Network security (e.g., TLS)
 * Hardware protocols (e.g., NFC, Bluetooth). But see [Web NFC](https://www.w3.org/community/web-nfc/) and [Web Bluetooth](https://www.w3.org/community/web-bluetooth/).
+* Verifiable claims. But see [Verifiable Claims WG](https://www.w3.org/2017/vc/WG/)
 
 #### Out of Scope for other reasons
 
 * User experience of enrollment of instruments
 * Payment handler communication with servers
-* Information storage
+* Information storage (e.g., how do payment handlers store credentials)
+* Payment initiation from native apps
 
 # Use Cases
 
