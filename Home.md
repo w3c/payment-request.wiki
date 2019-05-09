@@ -114,13 +114,21 @@ We will want to evaluate whether these should be in scope, postponed, or best ad
 
 * [Totals in multiple currencies](https://github.com/w3c/payment-request/issues/3)
 
-### Response Data
+### User Data
 
-* [Discount codes](https://github.com/w3c/payment-request/issues/145)
 * [Split given / family names](https://github.com/w3c/payment-request/issues/480)
 * [Phonetic name](https://github.com/w3c/payment-request/issues/837)
+
+### Shipping
+
 * [Custom shipping info](https://github.com/w3c/payment-request/issues/548)
 * [In-store pickup](https://github.com/w3c/payment-request/issues/389)
+* [Merchant-specified default shipping address](https://github.com/w3c/payment-request/issues/653)
+* [Alternate shipping address](https://github.com/w3c/payment-request/issues/537)
+
+### Other Response Data
+
+* [Discount codes](https://github.com/w3c/payment-request/issues/145)
 * [Agreement to terms and conditions](https://github.com/w3c/payment-request/issues/113)
 
 ### Control Features
