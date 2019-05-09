@@ -105,15 +105,17 @@ Notes:
 
 We will want to evaluate whether these should be in scope, postponed, or best addressed through other Web technologies.
 
-### UX Styling
+### UX and Styling
 
 * [Alternative button wording](https://github.com/w3c/payment-request/issues/701)
 * [Add more details (icons, labels)](https://github.com/w3c/payment-request/issues/761)
+* [Help strings for requested fields](https://github.com/w3c/payment-request/issues/864)
 
 ### Increased Granularity
 
 * Multi-tender payments
 * [Totals in multiple currencies](https://github.com/w3c/payment-request/issues/3)
+* [Supply quantity of items](https://github.com/w3c/payment-request/issues/861)
 
 ### User Data
 
@@ -149,6 +151,7 @@ We will want to evaluate whether these should be in scope, postponed, or best ad
 * [Pre-authorization](https://github.com/w3c/payment-request/issues/633)
 * [Aborting in-progress push payments](https://github.com/w3c/payment-request/issues/473)
 * [Payment handler identity in response data](https://github.com/w3c/payment-request/issues/815)
+* [Fine-grained error reporting with canMakePayment()](https://github.com/w3c/payment-request/issues/847)
 * [Notification to payment handler post-authorization](https://github.com/w3c/payment-request/issues/817)
 * See also the [Payment Handler issues list](https://github.com/w3c/payment-handler/issues/)
 
