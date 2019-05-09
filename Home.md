@@ -105,13 +105,14 @@ Notes:
 
 We will want to evaluate whether these should be in scope, postponed, or best addressed through other Web technologies.
 
+### UX Styling
+
+* [Alternative button wording](https://github.com/w3c/payment-request/issues/701)
+* [Add more details (icons, labels)](https://github.com/w3c/payment-request/issues/761)
+
 ### Increased Granularity
 
 * Multi-tender payments
-* Different shipping addresses for items in the same cart.
-
-### Request Data
-
 * [Totals in multiple currencies](https://github.com/w3c/payment-request/issues/3)
 
 ### User Data
@@ -130,6 +131,7 @@ We will want to evaluate whether these should be in scope, postponed, or best ad
 * [Alternate shipping address](https://github.com/w3c/payment-request/issues/537)
 * [Pre-calculate shipping cost for N addresses](https://github.com/w3c/payment-request/issues/615)
 * [Pre-filter shipping addresses by country](https://github.com/w3c/payment-request/issues/614)
+* Different shipping addresses for items in the same cart.
 
 ### Addresses Generally
 
@@ -141,14 +143,18 @@ We will want to evaluate whether these should be in scope, postponed, or best ad
 * [Discount codes](https://github.com/w3c/payment-request/issues/145)
 * [Agreement to terms and conditions](https://github.com/w3c/payment-request/issues/113)
 
-### Control Features
+### Interaction with Payment Handlers
 
+* [hasEnrolledInstrument](https://github.com/w3c/payment-request/issues/801)
 * [Pre-authorization](https://github.com/w3c/payment-request/issues/633)
 * [Aborting in-progress push payments](https://github.com/w3c/payment-request/issues/473)
+* [Payment handler identity in response data](https://github.com/w3c/payment-request/issues/815)
+* [Notification to payment handler post-authorization](https://github.com/w3c/payment-request/issues/817)
+* See also the [Payment Handler issues list](https://github.com/w3c/payment-handler/issues/)
 
 ## Out of Payment Request API Natural Scope
 
-Based on previous discussions, the current consensus is that these use cases are addressed outside of Payment Request API, potentially simply through other Web technologies, on the back end, etc.
+Based on previous discussions, the current consensus is that these use cases are addressed outside of Payment Request API, potentially simply through other Web technologies, or in a payment method definition, on the back end, etc.
 
 ### Recurring Payments
 
