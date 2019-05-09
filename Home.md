@@ -113,12 +113,21 @@ We will want to evaluate whether these should be in scope, postponed, or best ad
 * [Help strings for requested fields](https://github.com/w3c/payment-request/issues/864)
 * [New approach for gesture to invoke sheet](https://github.com/w3c/payment-request/issues/834)
 * [New approach to show supported methods before sheet](https://github.com/w3c/payment-request/issues/777)
+* Ability to use Payment Request API for information capture within a merchant-owned checkout experience, instead of presenting a checkout box outside the merchant experience (behind the scenes to the guest). 
 
-### Increased Granularity
+### Increased Request Granularity
 
-* Multi-tender payments
 * [Totals in multiple currencies](https://github.com/w3c/payment-request/issues/3)
 * [Indicate merchant-provided quantity of items](https://github.com/w3c/payment-request/issues/861)
+
+### Multi-Tender
+
+* Proprietary gift card combined with another payment type
+
+### Discounts
+
+* [Discount codes](https://github.com/w3c/payment-request/issues/145)
+* Ability to apply tender discounts (only the portion of the cart which is tender-eligible in the case of multi-tender)
 
 ### User Data in Response
 
@@ -136,16 +145,13 @@ We will want to evaluate whether these should be in scope, postponed, or best ad
 * [Alternate shipping address](https://github.com/w3c/payment-request/issues/537)
 * [Pre-calculate shipping cost for N addresses](https://github.com/w3c/payment-request/issues/615)
 * [Pre-filter shipping addresses by country](https://github.com/w3c/payment-request/issues/614)
-* Different shipping addresses for items in the same cart.
+* Ability to have multiple delivery methods in a single cart (at least pick up in store and shipping items)
+* Ability to have multiple shipping addresses in a single cart (items for me and gifted items sent directly)
 
 ### Address Components
 
 * [Region code](https://github.com/w3c/payment-request/issues/663)
 * [Latitude and longitude](https://github.com/w3c/payment-request/issues/677)
-
-### Other Response Data
-
-* [Discount codes](https://github.com/w3c/payment-request/issues/145)
 
 ### Payment Flows
 
