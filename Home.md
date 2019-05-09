@@ -118,6 +118,9 @@ We will want to evaluate whether these should be in scope, postponed, or best ad
 
 * [Split given / family names](https://github.com/w3c/payment-request/issues/480)
 * [Phonetic name](https://github.com/w3c/payment-request/issues/837)
+* [VAT ID](https://github.com/w3c/payment-request/issues/699)
+* [Birth date](https://github.com/w3c/payment-request/issues/859)
+* [National ID](https://github.com/w3c/payment-request/issues/859)
 
 ### Shipping
 
@@ -127,6 +130,11 @@ We will want to evaluate whether these should be in scope, postponed, or best ad
 * [Alternate shipping address](https://github.com/w3c/payment-request/issues/537)
 * [Pre-calculate shipping cost for N addresses](https://github.com/w3c/payment-request/issues/615)
 * [Pre-filter shipping addresses by country](https://github.com/w3c/payment-request/issues/614)
+
+### Addresses Generally
+
+* [Region code](https://github.com/w3c/payment-request/issues/663)
+* [Latitude and longitude](https://github.com/w3c/payment-request/issues/677)
 
 ### Other Response Data
 
