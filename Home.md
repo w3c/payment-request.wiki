@@ -118,9 +118,9 @@ We will want to evaluate whether these should be in scope, postponed, or best ad
 
 * Multi-tender payments
 * [Totals in multiple currencies](https://github.com/w3c/payment-request/issues/3)
-* [Supply quantity of items](https://github.com/w3c/payment-request/issues/861)
+* [Indicate merchant-provided quantity of items](https://github.com/w3c/payment-request/issues/861)
 
-### User Data
+### User Data in Response
 
 * [Split given / family names](https://github.com/w3c/payment-request/issues/480)
 * [Phonetic name](https://github.com/w3c/payment-request/issues/837)
@@ -138,7 +138,7 @@ We will want to evaluate whether these should be in scope, postponed, or best ad
 * [Pre-filter shipping addresses by country](https://github.com/w3c/payment-request/issues/614)
 * Different shipping addresses for items in the same cart.
 
-### Addresses Generally
+### Address Components
 
 * [Region code](https://github.com/w3c/payment-request/issues/663)
 * [Latitude and longitude](https://github.com/w3c/payment-request/issues/677)
@@ -146,13 +146,13 @@ We will want to evaluate whether these should be in scope, postponed, or best ad
 ### Other Response Data
 
 * [Discount codes](https://github.com/w3c/payment-request/issues/145)
-* [Agreement to terms and conditions](https://github.com/w3c/payment-request/issues/113)]
 
 ### Payment Flows
 
 * [Ride sharing and other optional total use cases](https://github.com/w3c/payment-request/issues/858)
 * [Pre-authorization](https://github.com/w3c/payment-request/issues/633)
 * [Aborting in-progress push payments](https://github.com/w3c/payment-request/issues/473)
+* [Agreement to terms and conditions](https://github.com/w3c/payment-request/issues/113)]
 * [Notification to payment handler post-authorization](https://github.com/w3c/payment-request/issues/817)
 * [Drop support for Push Payments](https://github.com/w3c/payment-request/issues/759)
 
