@@ -125,6 +125,8 @@ We will want to evaluate whether these should be in scope, postponed, or best ad
 * [In-store pickup](https://github.com/w3c/payment-request/issues/389)
 * [Merchant-specified default shipping address](https://github.com/w3c/payment-request/issues/653)
 * [Alternate shipping address](https://github.com/w3c/payment-request/issues/537)
+* [Pre-calculate shipping cost for N addresses](https://github.com/w3c/payment-request/issues/615)
+* [Pre-filter shipping addresses by country](https://github.com/w3c/payment-request/issues/614)
 
 ### Other Response Data
 
@@ -133,6 +135,7 @@ We will want to evaluate whether these should be in scope, postponed, or best ad
 
 ### Control Features
 
+* [Pre-authorization](https://github.com/w3c/payment-request/issues/633)
 * [Aborting in-progress push payments](https://github.com/w3c/payment-request/issues/473)
 
 ## Out of Payment Request API Natural Scope
