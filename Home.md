@@ -103,15 +103,37 @@ Notes:
 
 ## Potential Enhancements after Version 1.0
 
-### Multi-tender payments
+We will want to evaluate whether these should be in scope, postponed, or best addressed through other Web technologies.
 
-## Web Technologies other than Payment Request API
+### Increased Granularity
 
-## Backend Use Cases
+* Multi-tender payments
+* Different shipping addresses for items in the same cart.
+
+### Request Data
+
+* [Totals in multiple currencies](https://github.com/w3c/payment-request/issues/3)
+
+### Response Data
+
+* [Discount codes](https://github.com/w3c/payment-request/issues/145)
+* [Split given / family names](https://github.com/w3c/payment-request/issues/480)
+* [Phonetic name](https://github.com/w3c/payment-request/issues/837)
+* [Custom shipping info](https://github.com/w3c/payment-request/issues/548)
+* [In-store pickup](https://github.com/w3c/payment-request/issues/389)
+* [Agreement to terms and conditions](https://github.com/w3c/payment-request/issues/113)
+
+### Control Features
+
+* [Aborting in-progress push payments](https://github.com/w3c/payment-request/issues/473)
+
+## Out of Payment Request API Natural Scope
+
+Based on previous discussions, the current consensus is that these use cases are addressed outside of Payment Request API, potentially simply through other Web technologies, on the back end, etc.
 
 ### Recurring Payments
 
-
+* Payment Request API is well-suited to the initial capture of payment information. Recurring payments rely on reuse of stored data and to not require returning to the user. Therefore, they are best addressed through back end processes.
 
 # Implementation status
 * [Payment Request in caniuse](https://caniuse.com/#feat=payment-request)
