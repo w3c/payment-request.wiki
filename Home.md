@@ -101,7 +101,7 @@ Notes:
 
 ### Data Capture for User Account
 
-## Enhancements after Version 1.0
+## Potential Enhancements after Version 1.0
 
 ### Multi-tender payments
 
