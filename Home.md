@@ -144,16 +144,21 @@ We will want to evaluate whether these should be in scope, postponed, or best ad
 ### Other Response Data
 
 * [Discount codes](https://github.com/w3c/payment-request/issues/145)
-* [Agreement to terms and conditions](https://github.com/w3c/payment-request/issues/113)
+* [Agreement to terms and conditions](https://github.com/w3c/payment-request/issues/113)]
+
+### Payment Flows
+
+* [Ride sharing and other optional total use cases](https://github.com/w3c/payment-request/issues/858)
+* [Pre-authorization](https://github.com/w3c/payment-request/issues/633)
+* [Aborting in-progress push payments](https://github.com/w3c/payment-request/issues/473)
+* [Notification to payment handler post-authorization](https://github.com/w3c/payment-request/issues/817)
+* [Drop support for Push Payments](https://github.com/w3c/payment-request/issues/759)
 
 ### Interaction with Payment Handlers
 
 * [hasEnrolledInstrument](https://github.com/w3c/payment-request/issues/801)
-* [Pre-authorization](https://github.com/w3c/payment-request/issues/633)
-* [Aborting in-progress push payments](https://github.com/w3c/payment-request/issues/473)
 * [Payment handler identity in response data](https://github.com/w3c/payment-request/issues/815)
 * [Fine-grained error reporting with canMakePayment()](https://github.com/w3c/payment-request/issues/847)
-* [Notification to payment handler post-authorization](https://github.com/w3c/payment-request/issues/817)
 * See also the [Payment Handler issues list](https://github.com/w3c/payment-handler/issues/)
 
 ## Out of Payment Request API Natural Scope
