@@ -168,6 +168,7 @@ We will want to evaluate whether these should be in scope, postponed, or best ad
 * [hasEnrolledInstrument](https://github.com/w3c/payment-request/issues/801)
 * [Payment handler identity in response data](https://github.com/w3c/payment-request/issues/815)
 * [Fine-grained error reporting with canMakePayment()](https://github.com/w3c/payment-request/issues/847)
+* On the fly merchant validation and registration
 * See also the [Payment Handler issues list](https://github.com/w3c/payment-handler/issues/)
 
 ## Out of Payment Request API Natural Scope
