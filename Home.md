@@ -115,6 +115,7 @@ We will want to evaluate whether these should be in scope, postponed, or best ad
 * [New approach to show supported methods before sheet](https://github.com/w3c/payment-request/issues/777)
 * Enable payee to specify additional branding within sheet. (Need specific suggestions here.)
 * Ability to use Payment Request API for information capture within a merchant-owned checkout experience, instead of presenting a checkout box outside the merchant experience (behind the scenes to the guest). 
+* Ability to request data not just at payment request construction time, but also at other times during the transaction (even if not requested at construction time).
 
 ### Increased Request Granularity
 
