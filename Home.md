@@ -180,9 +180,8 @@ Based on previous discussions, the current consensus is that these use cases are
 
 * Payment Request API is well-suited to the initial capture of payment information. Recurring payments rely on reuse of stored data and to not require returning to the user. Therefore, they are best addressed through back end processes.
 
-# Implementation status
-* [Payment Request in caniuse](https://caniuse.com/#feat=payment-request)
 # Supporting materials
+* [Payment Request implementation status in in caniuse](https://caniuse.com/#feat=payment-request)
 * [Introductions / Demos](https://github.com/w3c/payment-request-info/wiki/Introductions)
 * [FAQ](https://github.com/w3c/payment-request-info/wiki/FAQ)
 * [Developer guides](https://github.com/w3c/payment-request-info/wiki/DeveloperGuides)
