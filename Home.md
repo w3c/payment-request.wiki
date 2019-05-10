@@ -104,6 +104,13 @@ Notes:
 
 ### Guest Checkout
 
+* For any payment method, merchant can request user name, user phone, user email, shipping address and some options, and payment credentials.
+* Implementations can address a variety of "readiness" scenarios:
+   * User has a registered payment handler with instrument primed to pay
+   * User has a registered payment handler but needs to add an instrument
+   * User does not yet have a payment handler but the mediator assists automatically based on payment method owner-provided data.
+   * User does not yet have a payment handler but the mediator assists automatically based on mediator-provided data.
+
 ### Data Capture for User Account
 
 ## Potential Enhancements after Version 1.0
