@@ -115,7 +115,7 @@ Background observations as part of discussion of use cases:
    * User does not yet have a payment handler but the mediator assists automatically based on payment method owner-provided data.
    * User does not yet have a payment handler but the mediator assists automatically based on mediator-provided data.
 
-### Various Merchant / Customer relationships
+### Merchant / Customer Relationship Lifecycle
 
 ### Guest Checkout
 
