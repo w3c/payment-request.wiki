@@ -115,26 +115,25 @@ Background observations as part of discussion of use cases:
    * User does not yet have a payment handler but the mediator assists automatically based on payment method owner-provided data.
    * User does not yet have a payment handler but the mediator assists automatically based on mediator-provided data.
 
+### Various Merchant / Customer relationships
+
 ### Guest Checkout
 
-* Consumer does not want to store any information on the merchant website.
+* Consumer does not wish to store any information on the merchant website.
 
-### Regular Flow
+### Account Creation
 
-* Merchant wants to jump into the payment app for an already registered consumer.
-  * Merchant may want to offload some of the PCI burden by not storing all payment information on file for the registered consumer.
-  * Consumer trust may increase if they have to jump through a payment app.
-  * Some consumers may not be sharing all of the payment information with the merchant.
+* During customer account creation, the merchant calls Payment Request to collect data and store it for later use.
 
-Using Payment Request in this flow is not a requirement, but an option for the merchant to see what creates uplift for them.
+### Returning Customer Who has not Stored Some Credentials
 
-### Sign Up Flow
+* In this scenario, the customer has an account with the merchant but chooses not to save some information in their account. 
+* Some consumers may not be comfortable with the merchant storing payment information. 
+* Merchants may prefer this flow in some cases for several reasons. If user confidence increases (because the user does not need to store information with the merchant), this may increase conversions. Also, Some merchants may wish to lower their PCI risk or data management costs by not storing sensitive payment credentials.
 
-* Merchant wants to collect data for the first time and store data for later.
+### Returning Customer Who Refreshes Credentials
 
-### Refresh Payment Credential
-
-* If a payment app provides a token that lasts only a while (e.g., credit card expiration), PR can be used to refresh the token when it's about to expire. However, some PSPs provide "account updater" services that allow getting the new card number with little to no consumer interaction.
+* The customer has previously stored payment credentials (e.g., a token) with the merchant, but those credentials can only be used for a limited period before they need to be refreshed, or they may expire (e.g., credit card expiration). For some payment methods and where the merchant has a back-end relationship, it may be possible to refresh credentials without user interaction (e.g., credit card account updater services). However, there may also be use cases where the merchant wishes to have a user interaction to re-confirm usage of credentials, and in this case Payment Request API might be invoked. However, it is likely that we would need to extend the API to support a post-Payment Request API interaction with the payment handler used for a particular transaction.
 
 ## Potential Enhancements after Version 1.0
 
