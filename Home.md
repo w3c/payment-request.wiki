@@ -209,7 +209,7 @@ Based on previous discussions, the current consensus is that these use cases are
 
 * Payment Request API is well-suited to the initial capture of payment information. Recurring payments rely on reuse of stored data and to not require returning to the user. Therefore, they are best addressed through back end processes.
 
-* Nevertheless, the Payment Request API should allow customization of the "Confirm" button to be "Subscribe" or "Save card in account".
+* Nevertheless, the Payment Request API should allow customization of the "Confirm" button to be "Subscribe" or "Save card in account" to clearly communicate to the user what they are authorizing.
 
 # Supporting materials
 * [Payment Request implementation status in in caniuse](https://caniuse.com/#feat=payment-request)
