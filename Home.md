@@ -71,8 +71,12 @@ The data the flows through the Payment Request and Payment Handler APIs is payme
 
 * Payment Handler API defines the information exchanged at registration, launch, and completion. 
 * Chrome supports a "just-in-time" registration by leveraging payment method owner default preferences in a payment method manifest information, but this is not defined in Payment Handler API.
-* Not yet implemented but under discussion: When there is no payment method owner or no default preference expressed, browsers may also offer default payment handler(s) for a payment method. It is not clear that this requires any changes to any API.
+* Not yet implemented but under discussion: When there is no payment method owner or no default preference expressed, browsers may also offer default payment handler(s) for a payment method. It is not clear that this requires any changes to any API; see the [related blog post](https://www.w3.org/blog/wpwg/2019/05/16/the-next-innovation-in-payment-handler-distribution/)
 * Payment Handler API supports instrument level display and selection of information in the sheet. The idea is to allow the user to rapidly identify and select an instrument, and then to launch the relevant payment handler with information about the selected instrument. This is designed to reduce friction and the number of clicks to payment. Although this feature has been specified, no mediator yet implements it.
+* In some use cases it may be interesting for the payee to interact with a payment handler after the completion of the Payment Request API. These use cases include:
+   * Electronic receipts (that might be stored by a payment handler)
+   * Protocols (e.g., SRC) where the the payment system includes a message from the payee back to the payment handler (e.g., with an update about the status of payment).  
+   * Refreshing a token; see the [draft token cryptogram description](https://w3c.github.io/webpayments-methods-tokenization/index.html#token-cryptogram)
 
 ### Out of Scope
 
