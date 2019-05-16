@@ -106,6 +106,8 @@ Notes:
 
 ## Version 1.0
 
+Background observations as part of discussion of use cases:
+
 * For any payment method, merchant can request user name, user phone, user email, shipping address and some options, and payment credentials.
 * Implementations can address a variety of "readiness" scenarios:
    * User has a registered payment handler with instrument primed to pay
