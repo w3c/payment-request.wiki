@@ -102,8 +102,6 @@ Notes:
 
 ## Version 1.0
 
-### Guest Checkout
-
 * For any payment method, merchant can request user name, user phone, user email, shipping address and some options, and payment credentials.
 * Implementations can address a variety of "readiness" scenarios:
    * User has a registered payment handler with instrument primed to pay
@@ -111,7 +109,26 @@ Notes:
    * User does not yet have a payment handler but the mediator assists automatically based on payment method owner-provided data.
    * User does not yet have a payment handler but the mediator assists automatically based on mediator-provided data.
 
-### Data Capture for User Account
+### Guest Checkout
+
+* Consumer does not want to store any information on the merchant website.
+
+### Regular Flow
+
+* Merchant wants to jump into the payment app for an already registered consumer.
+  * Merchant may want to offload some of the PCI burden by not storing all payment information on file for the registered consumer.
+  * Consumer trust may increase if they have to jump through a payment app.
+  * Some consumers may not be sharing all of the payment information with the merchant.
+
+Using Payment Request in this flow is not a requirement, but an option for the merchant to see what creates uplift for them.
+
+### Sign Up Flow
+
+* Merchant wants to collect data for the first time and store data for later.
+
+### Refresh Payment Credential
+
+* If a payment app provides a token that lasts only a while (e.g., credit card expiration), PR can be used to refresh the token when it's about to expire. However, some PSPs provide "account updater" services that allow getting the new card number with little to no consumer interaction.
 
 ## Potential Enhancements after Version 1.0
 
@@ -191,6 +208,8 @@ Based on previous discussions, the current consensus is that these use cases are
 ### Recurring Payments
 
 * Payment Request API is well-suited to the initial capture of payment information. Recurring payments rely on reuse of stored data and to not require returning to the user. Therefore, they are best addressed through back end processes.
+
+* Nevertheless, the Payment Request API should allow customization of the "Confirm" button to be "Subscribe" or "Save card in account".
 
 # Supporting materials
 * [Payment Request implementation status in in caniuse](https://caniuse.com/#feat=payment-request)
