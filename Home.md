@@ -193,7 +193,7 @@ We will want to evaluate whether these should be in scope, postponed, or best ad
 * [Ride sharing and other optional total use cases](https://github.com/w3c/payment-request/issues/858)
 * [Pre-authorization](https://github.com/w3c/payment-request/issues/633)
 * [Aborting in-progress push payments](https://github.com/w3c/payment-request/issues/473)
-* [Agreement to terms and conditions](https://github.com/w3c/payment-request/issues/113)]
+* [Agreement to terms and conditions](https://github.com/w3c/payment-request/issues/113)
 * [Notification to payment handler post-authorization](https://github.com/w3c/payment-request/issues/817)
 * [Drop support for Push Payments](https://github.com/w3c/payment-request/issues/759)
 * [Disbursements to multiple payees](https://github.com/w3c/payment-handler/issues/335)
