@@ -117,21 +117,21 @@ Background observations as part of discussion of use cases:
 
 ### Merchant / Customer Relationship Lifecycle
 
-### Guest Checkout
+#### Guest Checkout
 
 * Consumer does not wish to store any information on the merchant website.
 
-### Account Creation
+#### Account Creation
 
 * During customer account creation, the merchant calls Payment Request to collect data and store it for later use.
 
-### Returning Customer Who has not Stored Some Credentials
+#### Returning Customer Who has not Stored Some Credentials
 
 * In this scenario, the customer has an account with the merchant but chooses not to save some information in their account. 
 * Some consumers may not be comfortable with the merchant storing payment information. 
 * Merchants may prefer this flow in some cases for several reasons. If user confidence increases (because the user does not need to store information with the merchant), this may increase conversions. Also, Some merchants may wish to lower their PCI risk or data management costs by not storing sensitive payment credentials.
 
-### Returning Customer Who Refreshes Credentials
+#### Returning Customer Who Refreshes Credentials
 
 * The customer has previously stored payment credentials (e.g., a token) with the merchant, but those credentials can only be used for a limited period before they need to be refreshed, or they may expire (e.g., credit card expiration). For some payment methods and where the merchant has a back-end relationship, it may be possible to refresh credentials without user interaction (e.g., credit card account updater services). However, there may also be use cases where the merchant wishes to have a user interaction to re-confirm usage of credentials, and in this case Payment Request API might be invoked. However, it is likely that we would need to extend the API to support a post-Payment Request API interaction with the payment handler used for a particular transaction.
 
