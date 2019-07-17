@@ -141,7 +141,7 @@ We will want to evaluate whether these should be in scope, postponed, or best ad
 
 ### UX and Styling
 
-* [Alternative button wording](https://github.com/w3c/payment-request/issues/701). Enum or string?
+* [Alternative wording for buttons in the sheet](https://github.com/w3c/payment-request/issues/701). Enum or string?
 * [Add more details (icons, labels)](https://github.com/w3c/payment-request/issues/761)
 * [Help strings for requested fields](https://github.com/w3c/payment-request/issues/864)
 * [New approach for gesture to invoke sheet](https://github.com/w3c/payment-request/issues/834)
