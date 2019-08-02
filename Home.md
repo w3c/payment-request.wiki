@@ -143,7 +143,7 @@ We will want to evaluate whether these should be in scope, postponed, or best ad
 
 * [Alternative wording for buttons in the sheet](https://github.com/w3c/payment-request/issues/701). Enum or string?
 * [Add more details (icons, labels)](https://github.com/w3c/payment-request/issues/761)
-* [Help strings for requested fields](https://github.com/w3c/payment-request/issues/864)
+* [Help strings for requested fields](https://github.com/w3c/payment-request/issues/864). See also "Facilities for improved error reporting to the user" in our charter.
 * [New approach for gesture to invoke sheet](https://github.com/w3c/payment-request/issues/834)
 * [New approach to show supported methods before sheet](https://github.com/w3c/payment-request/issues/777)
 * Enable payee to specify additional branding within sheet. (Need specific suggestions here.)
@@ -206,6 +206,10 @@ We will want to evaluate whether these should be in scope, postponed, or best ad
 * [Fine-grained error reporting with canMakePayment()](https://github.com/w3c/payment-request/issues/847)
 * On the fly merchant validation and registration
 * See also the [Payment Handler issues list](https://github.com/w3c/payment-handler/issues/)
+
+### Development Tools
+
+* Facilities to enable merchants to test Payment Request API in their environments. See our charter.
 
 ## Out of Payment Request API Natural Scope
 
