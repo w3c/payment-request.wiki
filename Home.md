@@ -197,6 +197,7 @@ We will want to evaluate whether these should be in scope, postponed, or best ad
 * [Notification to payment handler post-authorization](https://github.com/w3c/payment-request/issues/817)
 * [Drop support for Push Payments](https://github.com/w3c/payment-request/issues/759)
 * [Disbursements to multiple payees](https://github.com/w3c/payment-handler/issues/335)
+* Trailing transactions (such as tips or post-checkout hotel expenses). See our charter.
 
 ### Interaction with Payment Handlers
 
