@@ -191,6 +191,7 @@ We will want to evaluate whether these should be in scope, postponed, or best ad
 ### Payment Flows
 
 * [Ride sharing and other optional total use cases](https://github.com/w3c/payment-request/issues/858)
+* [SKUs instead of totals](https://github.com/w3c/payment-request/issues/879)
 * [Pre-authorization](https://github.com/w3c/payment-request/issues/633)
 * [Aborting in-progress push payments](https://github.com/w3c/payment-request/issues/473)
 * [Agreement to terms and conditions](https://github.com/w3c/payment-request/issues/113)
