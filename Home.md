@@ -199,6 +199,7 @@ We will want to evaluate whether these should be in scope, postponed, or best ad
 * [Drop support for Push Payments](https://github.com/w3c/payment-request/issues/759)
 * [Disbursements to multiple payees](https://github.com/w3c/payment-handler/issues/335)
 * Trailing transactions (such as tips or post-checkout hotel expenses). See our charter.
+* Include card on file in PR API experience. See [Airbnb use case](https://www.w3.org/2019/09/15-wpwg-minutes.html#item07)
 
 ### Interaction with Payment Handlers
 
