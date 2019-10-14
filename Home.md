@@ -180,7 +180,7 @@ We will want to evaluate whether these should be in scope, postponed, or best ad
 * [Alternate shipping address](https://github.com/w3c/payment-request/issues/537)
 * [Pre-calculate shipping cost for N addresses](https://github.com/w3c/payment-request/issues/615)
 * [Pre-filter shipping addresses by country](https://github.com/w3c/payment-request/issues/614)
-* Ability to have multiple delivery methods in a single cart (at least pick up in store and shipping items)
+* Ability to have multiple delivery methods in a single cart (at least pick up in store and shipping items). See [issue 252](https://github.com/w3c/webpayments/issues/252)
 * Ability to have multiple shipping addresses in a single cart (items for me and gifted items sent directly)
 
 ### Address Components
