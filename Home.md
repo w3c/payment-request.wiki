@@ -157,7 +157,7 @@ We will want to evaluate whether these should be in scope, postponed, or best ad
 
 ### Multi-Tender
 
-* Proprietary gift card combined with another payment type
+* Paying with more than one instrument (e.g., a proprietary gift card combined with another payment type, or a credit card in combination with a peer-to-peer payment service).
 
 ### Discounts
 
