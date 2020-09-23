@@ -1,4 +1,4 @@
-Documenting here steps (initiated in 2020) to advance Payment Request API 1.0 to Recommendation. Questions? Ian Jacobs.
+Documenting here steps (initiated in 2020) to advance [Payment Request API 1.0](https://w3c.github.io/payment-request/) to Recommendation. Questions? Ian Jacobs.
 
 # Context
 
