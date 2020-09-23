@@ -1,0 +1,38 @@
+Documenting here steps (initiated in 2020) to advance Payment Request API 1.0 to Recommendation. Questions? Ian Jacobs.
+
+# Context
+
+* Payment Request API has been implemented in two browser engines (Chromium, Webkit) for several years.
+* See the [implementation report](https://w3c.github.io/test-results/payment-request/all.html) and [tests with fewer than 2 implementations](https://w3c.github.io/test-results/payment-request/less-than-2.html).
+* To further align the specification with implementations, see [milestones](https://github.com/w3c/payment-request/milestone/9) for what issues we expect to resolve before progressing on the Recommendation Track.
+* Because we anticipate removing a small number of features that are not implemented interoperably, per the W3C Process we expect to return to Candidate Recommendation prior to advancing to Proposed Recommendation.
+
+# Draft Timeline
+
+What follows is the **optimistic** timeline.
+
+* Prior to 6 October:
+   * Complete [milestones](https://github.com/w3c/payment-request/milestone/9)
+   * Create interop report
+   * Give heads-up to i18n groups based on their [i18n issue tracking](https://www.w3.org/PM/horizontal/?repo=w3c/i18n-activity#payment-request)
+* 6 October - 22 October: Call for Consensus to the Web Payments Working Group. At the same time:
+   * Notify horizontal groups per [guide on horizontal review](https://www.w3.org/Guide/documentreview#how_to_get_horizontal_review). We want to allow six weeks for these roups to consider the small number of changes that we have made since the most recent substantive CR publication ([PR API 12 Dec 2019](https://www.w3.org/TR/2019/CR-payment-request-20191212/)). We are taking into account that TPAC is happening and groups are busy.
+   * Notify public. Ian is thinking both of a blog post on the WG home page. That would be tweeted as well.
+* 19-22 October: [WPWG meeting](https://github.com/w3c/webpayments/wiki/2020-TPAC-WPWG-agenda)
+   * Our agenda includes time to address some issues.
+* 26-30 October: Publishing moratorium
+* 17 November: [Transition request](https://www.w3.org/Guide/transitions?profile=CR&cr=snapshot).
+* 1 December: Director's Decision, assuming time was required to schedule and hold a meeting with the Director.
+* 3 December: Publish Candidate Recommendation (and message to AC)
+   * This triggers a 60-day exclusion period. During this time we can also start the Proposed Rec AC review.
+* 23 December - 1 January: Publishing moratorium
+* 14 January 2021: Deadline for comments
+* 18 January 2021: Start Call for Consensus to advance to Proposed Recommendation
+* 28 January 2021: Transition request to advance to Proposed Recommendation
+* 1 February 2021: End of 60-day exclusion period.
+* 4 February 2021: Publication of Proposed Recommendation, start of AC Review
+* 4 March 2021: End of AC Review
+* 5 March 2021: Transition request to Recommendation
+* 11 March 2021: Publication of Recommendation
+
+Note: Dates in part determined with help from the [milestone calculator](https://w3c.github.io/spec-releases/milestones/).
