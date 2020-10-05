@@ -30,7 +30,7 @@ What follows is the **optimistic** timeline.
 * 18 January 2021: Start Call for Consensus to advance to Proposed Recommendation
 * 28 January 2021: Transition request to advance to Proposed Recommendation
 * 1 February 2021: End of 60-day exclusion period.
-* 4 February 2021: Publication of Proposed Recommendation, start of AC Review
+* 4 February 2021: Publication of Proposed Recommendation, start of AC Review, assessment of promotional opportunities (e.g., press release)
 * 4 March 2021: End of AC Review
 * 5 March 2021: Transition request to Recommendation
 * 11 March 2021: Publication of Recommendation
