@@ -16,7 +16,7 @@ What follows is the **optimistic** timeline.
    * Create interop report
    * <del>Give heads-up to i18n groups based on their [i18n issue tracking](https://www.w3.org/PM/horizontal/?repo=w3c/i18n-activity#payment-request)</del>
 * 15 October - 26 October: Call for Consensus to the Web Payments Working Group. At the same time:
-   * Notify horizontal groups per [guide on horizontal review](https://www.w3.org/Guide/documentreview#how_to_get_horizontal_review). We want to allow six weeks for these groups to consider the small number of changes that we have made since the most recent substantive CR publication ([PR API 12 Dec 2019](https://www.w3.org/TR/2019/CR-payment-request-20191212/)). We are taking into account that TPAC is happening and groups are busy.
+   * <del>Notify horizontal groups</del> per [guide on horizontal review](https://www.w3.org/Guide/documentreview#how_to_get_horizontal_review). We want to allow six weeks for these groups to consider the small number of changes that we have made since the most recent substantive CR publication ([PR API 12 Dec 2019](https://www.w3.org/TR/2019/CR-payment-request-20191212/)). We are taking into account that TPAC is happening and groups are busy.
    * Notify public. Ian is thinking both of a blog post on the WG home page. That would be tweeted as well.
 * 19-22 October: [WPWG meeting](https://github.com/w3c/webpayments/wiki/2020-TPAC-WPWG-agenda)
    * Our agenda includes time to address some issues.
