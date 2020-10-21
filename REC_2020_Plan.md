@@ -22,6 +22,7 @@ What follows is the **optimistic** timeline.
    * Our agenda includes time to address some issues.
 * 26-30 October: Publishing moratorium
 * 17 November: [Transition request](https://www.w3.org/Guide/transitions?profile=CR&cr=snapshot).
+   * Be sure we have updated implementation report with annotated "less than two" report.
 * 1 December: Director's Decision, assuming time was required to schedule and hold a meeting with the Director.
 * 3 December: Publish Candidate Recommendation (and message to AC)
    * This triggers a 60-day exclusion period. During this time we can also start the Proposed Rec AC review.
