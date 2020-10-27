@@ -21,6 +21,7 @@ What follows is the **optimistic** timeline.
 * 19-22 October: [WPWG meeting](https://github.com/w3c/webpayments/wiki/2020-TPAC-WPWG-agenda)
    * Our agenda includes time to address some issues.
 * 26-30 October: Publishing moratorium
+* 27 October: [Decision](https://lists.w3.org/Archives/Public/public-payments-wg/2020Oct/0012.html) sent to WPWG.
 * 17 November: [Transition request](https://www.w3.org/Guide/transitions?profile=CR&cr=snapshot).
    * Be sure we have updated implementation report with annotated "less than two" report.
 * 1 December: Director's Decision, assuming time was required to schedule and hold a meeting with the Director.
