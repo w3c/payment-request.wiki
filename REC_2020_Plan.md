@@ -25,10 +25,12 @@ What follows is the **optimistic** timeline.
 * 09 November: <del>[Transition request](https://www.w3.org/Guide/transitions?profile=CR&cr=snapshot).</del>
    * [PR API transition request](https://github.com/w3c/transitions/issues/287)
    * [MerchantValidationEvent interface transition request](https://github.com/w3c/transitions/issues/288)
-* 1 December: <del>Director's Decision</del>, assuming time was required to schedule and hold a meeting with the Director.
+* 20 November: <del>Director's Decision</del>, assuming time was required to schedule and hold a meeting with the Director.
    *  [PR API approval](https://github.com/w3c/transitions/issues/287#issuecomment-731395499)
    *  [MerchantValidationEvent approval](https://github.com/w3c/transitions/issues/288#issuecomment-727013306)
-* 3 December: Publish Candidate Recommendation (and message to AC)
+* 30 November: Publication Request
+   * Due to dependencies between the specifications, indicate to the Webmaster that PR API needs to be published first.
+* 3 December: Announce Candidate Recommendation (and message to AC)
    * This triggers a 60-day exclusion period. During this time we can also start the Proposed Rec AC review.
 * 23 December - 1 January: Publishing moratorium
 * 14 January 2021: Deadline for comments
