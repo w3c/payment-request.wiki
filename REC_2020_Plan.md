@@ -30,7 +30,7 @@ What follows is the **optimistic** timeline.
    *  [MerchantValidationEvent approval](https://github.com/w3c/transitions/issues/288#issuecomment-727013306)
 * 30 November: Publication Request
    * Due to dependencies between the specifications, indicate to the Webmaster that PR API needs to be published first.
-* 3 December: Announce Candidate Recommendation (and message to AC)
+* 3 December: <del>[Announce Candidate Recommendation](https://www.w3.org/blog/news/archives/8779) (and message to AC)</del> 
    * This triggers a 60-day exclusion period. During this time we can also start the Proposed Rec AC review.
 * 23 December - 1 January: Publishing moratorium
 * 14 January 2021: Deadline for comments
