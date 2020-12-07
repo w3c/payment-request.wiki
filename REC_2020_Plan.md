@@ -35,6 +35,7 @@ What follows is the **optimistic** timeline.
 * 23 December - 1 January: Publishing moratorium
 * 14 January 2021: Deadline for comments
 * 18 January 2021: Start Call for Consensus to advance to Proposed Recommendation
+   * Make sure test suite updated
 * 28 January 2021: Transition request to advance to Proposed Recommendation
 * 1 February 2021: End of 60-day exclusion period.
 * 4 February 2021: Publication of Proposed Recommendation, start of AC Review, assessment of promotional opportunities (e.g., press release)
