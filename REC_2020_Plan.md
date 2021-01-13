@@ -56,5 +56,5 @@ Notes on [less than 2 view](https://w3c.github.io/test-results/payment-request/l
 
 * Regarding 4 allowpayment request tests: Payment Request API 1.0 deprecated <code>allowpaymentrequest</code> on iframes in favor of <code>allow="payment"</code>. Payment Request in Webkit can only be used with ApplePay, but not within an iframe, so lack of support today does not affect interoperability in practice. We anticipate that should this change, feature policy would be the preferred direction.
 * Regarding 1 idlharness test: We are looking into a Chrome fix for this.
-* Regarding 1 payment request constructor test (duplicate PMI): This is a bug in Webkit. The fix is believed to be trivial.
+* Regarding 1 payment request constructor test (duplicate PMI): This is a bug in Webkit. The fix (to throw a RangeError) is believed to be trivial.
 * Regarding 6 show / consume tests: Chrome is known not to comply, but there are some users who depend on this behavior. The expectation is that [user activation delegation](https://discourse.wicg.io/t/capability-delegation/4821) will provide the desired functionality. Once available, Chrome plans to change code to bring it into compliance with Payment Request.
