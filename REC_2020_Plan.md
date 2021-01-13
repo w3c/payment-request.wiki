@@ -45,3 +45,13 @@ What follows is the **optimistic** timeline.
 * 11 March 2021: Publication of Recommendation
 
 Note: Dates in part determined with help from the [milestone calculator](https://w3c.github.io/spec-releases/milestones/).
+
+# Implementation Notes
+
+* [Implementation report](https://w3c.github.io/test-results/payment-request/all.html)
+
+## Less than Two View
+
+Notes on [less than 2 view](https://w3c.github.io/test-results/payment-request/less-than-2.html)
+
+* Regarding allowpayment request tests: Payment Request API 1.0 deprecated <code>allowpaymentrequest</code> on iframes in favor of <code>allow="payment"</code>. Payment Request in Webkit can only be used with ApplePay, but not within an iframe, so lack of support today does not affect interoperability in practice. We anticipate that should this change, feature policy would be the preferred direction.
