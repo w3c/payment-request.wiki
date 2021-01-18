@@ -35,7 +35,7 @@ What follows is the **optimistic** timeline.
 * 8 December: <del>Publish [MerchantValidationEvent](https://www.w3.org/TR/2020/NOTE-merchant-validation-20201208/) Note</del>
 * 23 December - 1 January: Publishing moratorium
 * 14 January 2021: Deadline for comments
-* 18 January 2021: Start Call for Consensus to advance to Proposed Recommendation
+* 18 January 2021: Start <del>[Call for Consensus to advance to Proposed Recommendation](https://lists.w3.org/Archives/Public/public-payments-wg/2021Jan/0005.html)</del>
 * 28 January 2021: Transition request to advance to Proposed Recommendation
    * Make sure test suite updated
 * 1 February 2021: End of 60-day exclusion period.
