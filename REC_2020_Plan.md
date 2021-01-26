@@ -36,13 +36,12 @@ What follows is the **optimistic** timeline.
 * 23 December - 1 January: Publishing moratorium
 * 14 January 2021: Deadline for comments
 * 18 January 2021: Start <del>[Call for Consensus to advance to Proposed Recommendation](https://lists.w3.org/Archives/Public/public-payments-wg/2021Jan/0005.html)</del>
-* 28 January 2021: Transition request to advance to Proposed Recommendation
-   * Make sure test suite updated
 * 1 February 2021: End of 60-day exclusion period.
-* 4 February 2021: Publication of Proposed Recommendation, start of AC Review, assessment of promotional opportunities (e.g., press release)
-* 4 March 2021: End of AC Review
-* 5 March 2021: Transition request to Recommendation
-* 11 March 2021: Publication of Recommendation
+* 4 February 2021: Transition request to advance to Proposed Recommendation
+* 9 February 2021: Publication of Proposed Recommendation, start of AC Review, assessment of promotional opportunities (e.g., press release)
+* 9 March 2021: End of AC Review
+* 11 March 2021: Transition request to Recommendation
+* 16 March 2021: Publication of Recommendation
 
 Note: Dates in part determined with help from the [milestone calculator](https://w3c.github.io/spec-releases/milestones/).
 
