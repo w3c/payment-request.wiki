@@ -35,13 +35,18 @@ What follows is the **optimistic** timeline.
 * 8 December: <del>Publish [MerchantValidationEvent](https://www.w3.org/TR/2020/NOTE-merchant-validation-20201208/) Note</del>
 * 23 December - 1 January: Publishing moratorium
 * 14 January 2021: Deadline for comments
-* 18 January 2021: Start <del>[Call for Consensus to advance to Proposed Recommendation](https://lists.w3.org/Archives/Public/public-payments-wg/2021Jan/0005.html)</del>
-* 1 February 2021: End of 60-day exclusion period.
-* 4 February 2021: Transition request to advance to Proposed Recommendation
-* 9 February 2021: Publication of Proposed Recommendation, start of AC Review, assessment of promotional opportunities (e.g., press release)
-* 9 March 2021: End of AC Review
-* 11 March 2021: Transition request to Recommendation
-* 16 March 2021: Publication of Recommendation
+
+At this point we adapted our timeline based on (1) a desire to address a previous privacy issue and (2) I18N review.
+
+* 17 May: Call for Consensus in the WPWG to republish A CR snapshot AND ALSO to advance to PR without another Call for Consensus (until 23 May)
+* 24 May: Transition request to republish a CR snapshot.
+   * This triggers a 60-day exclusion period (until 31 July). During this time we can also start the Proposed Rec AC review.
+* 28 May: Director Approval. Request Webmaster re-publication as a CR.
+* 1 June: Re-publication of the CR.
+* 13 July: Transition request to publish a Proposed Recommendation
+* 20 July: Publication of the Proposed Recommendation
+* 17 August: End of Advisory Committee Review
+* 24 August: Publication of the Recommendation
 
 Note: Dates in part determined with help from the [milestone calculator](https://w3c.github.io/spec-releases/milestones/).
 
