@@ -43,6 +43,7 @@ At this point we adapted our timeline based on (1) a desire to address a previou
    * This triggers a 60-day exclusion period (until 31 July). During this time we can also start the Proposed Rec AC review.
 * 28 May: Director Approval. Request Webmaster re-publication as a CR.
 * 1 June: Re-publication of the CR.
+   * Note: The CR triggers a 60-day exclusion opportunity (even though we only removed features). Thus, there is a 6-week gap until requesting to advance to PR.
 * 13 July: Transition request to publish a Proposed Recommendation
 * 20 July: Publication of the Proposed Recommendation
 * 17 August: End of Advisory Committee Review
