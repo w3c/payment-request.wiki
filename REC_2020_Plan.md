@@ -38,7 +38,7 @@ What follows is the **optimistic** timeline.
 
 At this point we adapted our timeline based on (1) a desire to address a previous privacy issue and (2) I18N review.
 
-* 17 May: Call for Consensus in the WPWG to republish A CR snapshot AND ALSO (because we are only removing things) to advance to PR without another Call for Consensus (until 23 May)
+* 2 June: Call for Consensus in the WPWG to republish A CR snapshot AND ALSO (because we are only removing things) to advance to PR without another Call for Consensus (until 18 May)
 * 24 May: Transition request to republish a CR snapshot.
    * This triggers a 60-day exclusion period (until 31 July). During this time we can also start the Proposed Rec AC review.
 * 28 May: Director Approval. Request Webmaster re-publication as a CR.
