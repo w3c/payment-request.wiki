@@ -45,10 +45,13 @@ At this point we adapted our timeline based on (1) a desire to address a previou
 * 29 June: Re-publication of the CR.
    * Note: The CR triggers a 60-day exclusion opportunity (even though we only removed features). Thus, there is a 6-week gap until requesting to advance to PR.
    * Note: During this time we will update the implementation report.
-* 13 July: Transition request to publish a Proposed Recommendation
-* 20 July: Publication of the Proposed Recommendation
-* 17 August: End of Advisory Committee Review
-* 24 August: Publication of the Recommendation
+* 17 August: Transition request to publish a Proposed Recommendation
+* 24 August: Publication of the Proposed Recommendation
+* 4 September: End of 60-day exclusion opportunity
+* 13-17 September: Publishing Moratorium
+* 21 September: End of Advisory Committee Review
+* 22 September: Transition Request to Recommendation
+* 28 September: Publication of Recommendation
 
 Note: Dates in part determined with help from the [milestone calculator](https://w3c.github.io/spec-releases/milestones/).
 
