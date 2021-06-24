@@ -45,6 +45,7 @@ At this point we adapted our timeline based on (1) a desire to address a previou
 * 29 June: Re-publication of the CR.
    * Note: The CR triggers a 60-day exclusion opportunity (even though we only removed features). Thus, there is a 6-week gap until requesting to advance to PR.
    * Note: During this time we will update the implementation report.
+   * Note: Turn on auto-publishing.
 * 17 August: Transition request to publish a Proposed Recommendation
 * 24 August: Publication of the Proposed Recommendation
 * 4 September: End of 60-day exclusion opportunity
