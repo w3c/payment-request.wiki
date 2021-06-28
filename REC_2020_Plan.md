@@ -34,7 +34,7 @@ Documenting here steps (initiated in 2020 and completed in 2021) to advance [Pay
 * 23 December - 1 January: Publishing moratorium
 * 14 January 2021: Deadline for comments
 
-At this point we adapted our timeline based on (1) a desire to address a previous privacy issue and (2) I18N review.
+In Q2 2021 we adapted our timeline based on (1) a desire to address a previous privacy issue and (2) I18N review.
 
 * 2 June: Call for Consensus in the WPWG to republish A CR snapshot AND ALSO (because we are only removing things) to advance to PR without another Call for Consensus (until 18 June)
 * 22 June: Transition request to republish a CR snapshot.
