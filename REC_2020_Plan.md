@@ -11,7 +11,7 @@ Documenting here steps (initiated in 2020 and completed in 2021) to advance [Pay
 
 What follows is the **optimistic** timeline.
 
-* Prior to 15 October:
+* Prior to 15 October 2020:
    * Complete [milestones](https://github.com/w3c/payment-request/milestone/9)
    * Create interop report
    * <del>Give heads-up to i18n groups based on their [i18n issue tracking](https://www.w3.org/PM/horizontal/?repo=w3c/i18n-activity#payment-request)</del>
