@@ -7,9 +7,7 @@ Documenting here steps (initiated in 2020 and completed in 2021) to advance [Pay
 * To further align the specification with implementations, see [milestones](https://github.com/w3c/payment-request/milestone/9) for what issues we expect to resolve before progressing on the Recommendation Track.
 * Because we anticipate removing a small number of features that are not implemented interoperably, per the W3C Process we expect to return to Candidate Recommendation prior to advancing to Proposed Recommendation.
 
-# Draft Timeline
-
-What follows is the **optimistic** timeline.
+# Timeline
 
 * Prior to 15 October 2020:
    * Complete [milestones](https://github.com/w3c/payment-request/milestone/9)
