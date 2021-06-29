@@ -50,7 +50,7 @@ In Q2 2021 we adapted our timeline based on (1) a desire to address a previous p
 * 13-17 September: Publishing Moratorium
 * 21 September: End of Advisory Committee Review
 * 22 September: Transition Request to Recommendation
-* 28 September: Publication of Recommendation
+* 30 September: Publication of Recommendation
 * 18-29 October: Publishing Moratorium
 
 Note: Dates in part determined with help from the [milestone calculator](https://w3c.github.io/spec-releases/milestones/).
