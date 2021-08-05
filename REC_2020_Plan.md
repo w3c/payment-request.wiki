@@ -44,7 +44,7 @@ In Q2 2021 we adapted our timeline based on (1) a desire to address a previous p
    * Note: The CR triggers a 60-day exclusion opportunity (even though we only removed features). Thus, there is a 6-week gap until requesting to advance to PR.
    * Note: During this time we will update the implementation report.
    * Note: <del>Turn on auto-publishing</del>.
-* 17 August: [https://github.com/w3c/transitions/issues/new?assignees=swickr&labels=Awaiting+Director%2C+Entering+PR&template=pr-new.md&title=PR+Request+for+%3Ctitle%3E Transition request] to publish PR API and Payment Method Identifiers as Proposed Recommendations.
+* 17 August: [https://github.com/w3c/transitions/issues/new?assignees=swickr&labels=Awaiting+Director%2C+Entering+PR&template=pr-new.md&title=PR+Request+for+%3Ctitle%3E](Transition request) to publish PR API and Payment Method Identifiers as Proposed Recommendations.
 * 24 August: Publication of the Proposed Recommendations
 * 4 September: End of 60-day exclusion opportunity
 * 13-17 September: Publishing Moratorium
