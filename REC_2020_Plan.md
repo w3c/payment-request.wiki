@@ -42,10 +42,10 @@ In Q2 2021 we adapted our timeline based on (1) a desire to address a previous p
 * 28 June: <del>[Director Approval](https://github.com/w3c/transitions/issues/346#issuecomment-868786554)</del>. Request Webmaster re-publication as a CR.
 * 29 June: <del>[Re-publication of the CR](https://www.w3.org/blog/news/archives/9122).</del>
    * Note: The CR triggers a 60-day exclusion opportunity (even though we only removed features). Thus, there is a 6-week gap until requesting to advance to PR.
-   * Note: During this time we will update the implementation report.
+   * Note: <del>During this time we will update the [implementation report](https://w3c.github.io/test-results/payment-request/all.html) and [less than 2](https://w3c.github.io/test-results/payment-request/less-than-2.html).</del>
    * Note: <del>Turn on auto-publishing</del>.
 * 4 September: End of 60-day exclusion opportunity
-* 7 September: [Transition request to PR](https://github.com/w3c/transitions/issues/377)
+* 7 September: <del>[Transition request to PR](https://github.com/w3c/transitions/issues/377)</del>
 * 13-17 September: Publishing Moratorium
 * 29 September: Publication request for 30 September
 * 30 September: Start of AC Review
