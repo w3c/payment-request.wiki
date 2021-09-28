@@ -44,14 +44,15 @@ In Q2 2021 we adapted our timeline based on (1) a desire to address a previous p
    * Note: The CR triggers a 60-day exclusion opportunity (even though we only removed features). Thus, there is a 6-week gap until requesting to advance to PR.
    * Note: During this time we will update the implementation report.
    * Note: <del>Turn on auto-publishing</del>.
-* 17 August: [https://github.com/w3c/transitions/issues/new?assignees=swickr&labels=Awaiting+Director%2C+Entering+PR&template=pr-new.md&title=PR+Request+for+%3Ctitle%3E](Transition request) to publish PR API and Payment Method Identifiers as Proposed Recommendations.
-* 24 August: Publication of the Proposed Recommendations
 * 4 September: End of 60-day exclusion opportunity
+* 7 September: [Transition request to PR](https://github.com/w3c/transitions/issues/377)
 * 13-17 September: Publishing Moratorium
-* 21 September: End of Advisory Committee Review
-* 22 September: Transition Request to Recommendation for PR API and PMI
-* 30 September: Publication of Recommendations
+* 29 September: Publication request for 30 September
+* 30 September: Start of AC Review
 * 18-29 October: Publishing Moratorium
+* 28 October: End of Advisory Committee Review
+* 1 November: Transition Request to Recommendation for PR API and PMI
+* 9 November: Publication of Recommendations
 
 Note: Dates in part determined with help from the [milestone calculator](https://w3c.github.io/spec-releases/milestones/).
 
