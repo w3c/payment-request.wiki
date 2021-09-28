@@ -37,7 +37,7 @@ Documenting here steps (initiated in 2020 and completed in 2021) to advance [Pay
 In Q2 2021 we adapted our timeline based on (1) a desire to address a previous privacy issue and (2) I18N review.
 
 * 2 June: <del>[Call for Consensus](https://lists.w3.org/Archives/Public/public-payments-wg/2021Jun/0000.html)</del> in the WPWG to republish A CR snapshot AND ALSO (because we are only removing things) to advance to PR without another Call for Consensus (until 18 June)
-* 22 June: [Transition request](https://github.com/w3c/transitions/issues/346) to republish a CR snapshot.
+* 22 June: <del>[Transition request](https://github.com/w3c/transitions/issues/346) to republish a CR snapshot.</del>
    * This triggers a 60-day exclusion period. During this time we can also start the Proposed Rec AC review.
 * 28 June: <del>[Director Approval](https://github.com/w3c/transitions/issues/346#issuecomment-868786554)</del>. Request Webmaster re-publication as a CR.
 * 29 June: <del>[Re-publication of the CR](https://www.w3.org/blog/news/archives/9122).</del>
