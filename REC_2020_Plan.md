@@ -48,7 +48,7 @@ In Q2 2021 we adapted our timeline based on (1) a desire to address a previous p
 * 7 September: <del>[Transition request to PR](https://github.com/w3c/transitions/issues/377)</del>
 * 13-17 September: Publishing Moratorium
 * 29 September: Publication request for 30 September
-* 30 September: Start of AC Review
+* 30 September: Publication of PR and Start of AC Review
 * 18-29 October: Publishing Moratorium
 * 28 October: End of Advisory Committee Review
 * 1 November: Transition Request to Recommendation for PR API and PMI
